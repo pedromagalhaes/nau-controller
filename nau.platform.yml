@@ -13,7 +13,7 @@ jira:
   unknownTarget: Not sure
 workflow:
   provider: jira
-  profile: assisted
+  profile: qa-handoff
   approval:
     from: To Do
     fromId: 10003
@@ -38,6 +38,7 @@ workflow:
     generateTestPlan: true
     includeEvidence: true
     language: en
+    readyStatusId: 10007
 agent:
   default: codex
   allowed: [codex, claude-code]
