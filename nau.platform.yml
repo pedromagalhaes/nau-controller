@@ -43,7 +43,7 @@ agent:
   default: codex
   allowed: [codex, claude-code]
 budget:
-  perRunUsd: 1
+  perRunUsd: 0.25
 security:
   humanReview: true
   automaticMerge: false
