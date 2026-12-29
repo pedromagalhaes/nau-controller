@@ -22,7 +22,7 @@ permissions:
 jobs:
   nau:
     name: NAU
-    uses: pedromagalhaes/ai-delivery-sandbox/.github/workflows/jira-intake.yml@e4bac92450ce16a38f5069a68654134763e3c3ad
+    uses: pedromagalhaes/ai-delivery-sandbox/.github/workflows/jira-intake.yml@e61755e63f257a8417a6d22edc65c446a3001ba4
     with:
       issue_key: ${{ inputs.issue_key }}
       mode: ${{ inputs.mode }}
