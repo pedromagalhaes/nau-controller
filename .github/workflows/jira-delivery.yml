@@ -41,7 +41,7 @@ permissions:
 jobs:
   nau:
     name: NAU
-    uses: pedromagalhaes/ai-delivery-sandbox/.github/workflows/jira-delivery.yml@e61755e63f257a8417a6d22edc65c446a3001ba4
+    uses: pedromagalhaes/ai-delivery-sandbox/.github/workflows/jira-delivery.yml@2bc34d1e81382bd300b76b1b429791e83fc97890
     with:
       target: ${{ inputs.target }}
       agent: ${{ inputs.agent }}
